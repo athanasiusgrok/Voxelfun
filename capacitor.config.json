@@ -1,0 +1,6 @@
+{
+  "appId": "com.voxelfun.game",
+  "appName": "VoxelFun",
+  "webDir": "www",
+  "bundledWebRuntime": false
+}
